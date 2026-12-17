@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bo Wang, Ph.D. student at Fudan University, currently at Nex-AGI. Research on agents, continual learning, and memory.">
+  <title>Bo Wang (王博)</title>
+  <link rel="icon" href="monogram.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="zh-CN" href="zh.html">
+  <link rel="preload" as="font" href="lato-regular.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<main id="top">
+  <header>
+    <h1>Bo Wang <span lang="zh-CN">（王博）</span></h1>
+    <a class="portrait preview" href="bo-wang.jpg" aria-label="View full portrait of Bo Wang">
+      <img src="bo-wang.jpg" width="1280" height="1920" alt="Bo Wang by a lake" fetchpriority="high">
+    </a>
+    <div class="intro">
+        <p>I’m a Ph.D. student in Computer Science at <a href="https://www.fudan.edu.cn/">Fudan University</a>, advised by Prof. <a href="https://xpqiu.github.io/">Xipeng Qiu</a>. I’m currently at <a href="https://nex-agi.com/n1/en/">Nex-AGI</a>.</p>
+        <p>I’m probably more of a <em>dreamer</em> than a traditional researcher. My projects often start with a question like “What if AI could learn from yesterday’s mistakes?” I follow it into a new field, learn what I need, and find a small way to contribute. I hope those pieces will eventually add up to the AI I imagine. I care more about what I’ve come to understand than how many papers I’ve published.</p>
+        <p>I keep coming back to <strong>agents, continual learning, and memory</strong>. I want to build things that are both interesting and useful. Right now, I’m exploring how to build shared memory for organizations and how people and AI can work together more efficiently.</p>
+        <p>I’m grateful for the friends I’ve made along the way. If you enjoy thinking about these questions too, drop me a line at <a href="mailto:oliver.b.wang2001@gmail.com">oliver.b.wang2001@gmail.com</a>.</p>
+        <nav aria-label="Profile links"><span><a href="https://scholar.google.com/citations?user=Q8xj86EAAAAJ&amp;hl=en">Google Scholar</a> <span class="div" aria-hidden="true">/</span> <a href="Bo-Wang-CV.pdf">CV</a></span> <span class="div" aria-hidden="true">/</span> <span><a href="https://x.com/bo_wang39720">Twitter (X)</a> <span class="div" aria-hidden="true">/</span> <a href="https://www.xiaohongshu.com/user/profile/638aa6ec000000001f017610">Xiaohongshu</a> <span class="div" aria-hidden="true">/</span> <a href="zh.html" hreflang="zh-CN" lang="zh-CN">中文</a></span></nav>
+    </div>
+  </header>
+
+  <section id="news">
+    <h2>News</h2>
+    <ul class="history">
+      <li><strong>[Dec. 2026]</strong> In <em><a href="https://huggingface.co/papers/2612.11568">What Matters Right Now?</a></em> we ask whether AI assistants can predict which part of a reply the user will focus on next.</li>
+      <li><strong>[2026]</strong> During my internship on ByteDance’s Lark team, I led <a href="#context">ContextWeave</a>, an infiniteRL project on evaluating agent memory over months of real work. The paper received high scores from the ICLR reviewers.</li>
+      <li><strong>[2025]</strong> I got to explore reinforcement learning with a fantastic group of younger students in our lab. We called ourselves <strong>infiniteRL</strong>. I still think that’s pretty cool! In a single year, we published two papers at CCF-A venues and one at a CCF-B venue.</li>
+      <li><strong>[2025]</strong> NeurIPS accepted <a href="#implicit">Implicit Reward as the Bridge</a>, and EMNLP accepted <a href="#rearank">REARANK</a>. Implicit Reward is one of my favorite projects. I love how well the theory and experiments came together. So much of what I know about post-training came from working on that paper. I’m still a little bummed we didn’t win an award, haha.</li>
+      <li><strong>[2024]</strong> <a href="#memory">In-Memory Learning</a> sparked my interest in agents and memory. We asked how much an agent could learn just by writing and revising its own notes.</li>
+      <li><strong>[2023–24]</strong> I started out on the <a href="https://github.com/InternLM/InternLM">InternLM</a> team at Shanghai AI Laboratory, one of the first teams in China to train large language models. I helped train both models and built the tokenizers for InternLM and InternLM2. I still have lots of ideas for tokenizers that I’d love to try, but it seems the time isn’t quite right yet.</li>
+    </ul>
+  </section>
+
+  <section id="papers">
+    <h2>Highlighted Papers</h2>
+    <p class="note">Full publication list on <a href="https://scholar.google.com/citations?user=Q8xj86EAAAAJ&amp;hl=en">Google Scholar</a>. &nbsp; * Equal contribution.</p>
+    <article class="paper" id="attention">
+      <a href="attention.png" class="preview" aria-label="Enlarge figure · How a user’s next message reveals what caught their attention">
+        <img loading="lazy" src="attention.png" alt="How a user’s next message reveals what caught their attention" width="1254" height="1100">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2612.11568">What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</a></h3>
+        <div class="byline" lang="en">Yang Liu*, <strong>Bo Wang</strong>*, Enxi Wang, Luozhijie Jin, Yuqian Yao<span id="rest-attention">, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu</span><span hidden class="etc">, et al.</span> <button hidden type="button" class="reveal" aria-controls="rest-attention" data-more="all authors" data-less="show fewer">all authors</button></div>
+        <div class="resources"><em>arXiv</em>, 2026 &nbsp; <a href="https://arxiv.org/pdf/2612.11568">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://huggingface.co/papers/2612.11568">Hugging Face</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/Linxi000/attention-misalignment">code</a></div>
+        <p>Which part of an AI response will the user pick up on next? We studied 40,375 turns of real conversations. In controlled experiments, moving the relevant part to the front cut the number of turns needed to finish a task.</p>
+      </div>
+    </article>
+    <article class="paper" id="context">
+      <a href="context.png" class="preview" aria-label="Enlarge figure · How ContextWeave evaluates agent memory across tasks">
+        <img loading="lazy" src="context.png" alt="How ContextWeave evaluates agent memory across tasks" width="1395" height="530">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2608.04830">ContextWeave: A Real-World Workflow Benchmark</a></h3>
+        <div class="byline" lang="en"><strong>Bo Wang</strong>*, Yuqian Yao*, Enxi Wang*, Luozhijie Jin*, Yang Liu*<span id="rest-context">, Yiran Suo, Yuxuan Cai, Enyu Zhou, Yufei Gao, Honglin Guo, Tianyu Huai, Li Ji, Zhikai Lei, Bufan Li, Lizhi Lin, Jinxiu Liu, Jie Yang, Jiazheng Zhou, Maosen Zhou, Pengfang Qian, Shichun Liu, Guanshan Liu, Hao Zheng, Yunhao Yu, Hang Yan, Jihua Kang, Xinchi Chen, Xipeng Qiu</span><span hidden class="etc">, et al.</span> <button hidden type="button" class="reveal" aria-controls="rest-context" data-more="all authors" data-less="show fewer">all authors</button></div>
+        <div class="resources"><em>arXiv</em>, 2026 &nbsp; <a href="https://arxiv.org/pdf/2608.04830">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/OpenMOSS/ContextWeave">code</a></div>
+        <p>Does remembering past work help an agent do the next task better? We reconstructed 1,005 tasks from months of work histories and tested how memory affects the quality of the work and the agent’s ability to follow individual preferences.</p>
+      </div>
+    </article>
+    <article class="paper" id="implicit">
+      <a href="implicit.png" class="preview" aria-label="Enlarge figure · The relationship between supervised fine-tuning and preference optimization">
+        <img loading="lazy" src="implicit.png" alt="The relationship between supervised fine-tuning and preference optimization" width="1368" height="828">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2507.00018">Implicit Reward as the Bridge: A Unified View of SFT and DPO Connections</a></h3>
+        <div class="byline" lang="en"><strong>Bo Wang</strong>*, Qinyuan Cheng*, Runyu Peng*, Rong Bao, Peiji Li, Qipeng Guo, Linyang Li, Zhiyuan Zeng, Yunhua Zhou, Xipeng Qiu</div>
+        <div class="resources"><em>NeurIPS</em>, 2025 &nbsp; <a href="https://arxiv.org/pdf/2507.00018">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://papers.neurips.cc/paper_files/paper/2025/hash/6599417a0b34d6ab7836cf86f8dd138c-Abstract-Conference.html">proceedings</a></div>
+        <p>We show how implicit rewards connect supervised fine-tuning and direct preference optimization. This perspective reveals a missing KL term in the usual fine-tuning objective and shows why a lower learning rate can improve win rates.</p>
+      </div>
+    </article>
+    <article class="paper" id="rearank">
+      <a href="rearank.png" class="preview" aria-label="Enlarge figure · Reasoning about documents before ranking them">
+        <img loading="lazy" src="rearank.png" alt="Reasoning about documents before ranking them" width="1350" height="630">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2505.20046">REARANK: Reasoning Re-ranking Agent via Reinforcement Learning</a></h3>
+        <div class="byline" lang="en">Le Zhang*, <strong>Bo Wang</strong>*, Xipeng Qiu, Siva Reddy, Aishwarya Agrawal</div>
+        <div class="resources"><em>EMNLP</em>, 2025 &nbsp; <a href="https://arxiv.org/pdf/2505.20046">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/lezhang7/Rearank">code</a></div>
+        <p>We trained a language model to reason about the relevance of several documents before ranking them. With just 179 annotated examples, REARANK-7B outperformed GPT-4 on the reasoning-intensive BRIGHT benchmark.</p>
+      </div>
+    </article>
+    <article class="paper" id="memory">
+      <a href="memory.png" class="preview" aria-label="Enlarge figure · How an agent turns past experience into reusable notes">
+        <img loading="lazy" src="memory.png" alt="How an agent turns past experience into reusable notes" width="1266" height="672">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2403.02757">In-Memory Learning: A Declarative Learning Framework for Large Language Models</a></h3>
+        <div class="byline" lang="en"><strong>Bo Wang</strong>, Tianxiang Sun, Hang Yan, Siyin Wang, Qingyuan Cheng, Xipeng Qiu</div>
+        <div class="resources"><em>arXiv</em>, 2024 &nbsp; <a href="https://arxiv.org/pdf/2403.02757">PDF</a></div>
+        <p>Can an agent learn from experience without updating its weights? Our agents write down lessons from past attempts, revise their notes as they go, and consult them when they face a similar problem.</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="more">
+    <h2>Other Papers</h2>
+    <ul lang="en" class="other">
+      <li><a href="https://arxiv.org/abs/2604.11297">The Past Is Not Past: Memory-Enhanced Dynamic Reward Shaping</a>. <em>EMNLP 2026</em>.</li>
+      <li><a href="https://arxiv.org/abs/2603.04918">BandPO: Bridging Trust Regions and Ratio Clipping via Probability-Aware Bounds for LLM Reinforcement Learning</a>. <em>ICML 2026</em>.</li>
+      <li><a href="https://aclanthology.org/2026.acl-long.405/">Efficient KL Divergence Estimation via Truncated Top-K Integration for Large Language Models</a>. <em>ACL 2026</em>.</li>
+      <li><a href="https://arxiv.org/abs/2410.23918">BitStack: Any-Size Compression of Large Language Models in Variable Memory Environments</a>. <em>ICLR 2025</em>.</li>
+      <li><a href="https://arxiv.org/abs/2412.14135">Scaling of Search and Learning: A Roadmap to Reproduce o1 from Reinforcement Learning Perspective</a>. <em>arXiv 2024</em>.</li>
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p>I served as a teaching assistant for the following courses at Fudan University.</p>
+    <ul>
+      <li>Theory and Methods of Large Language Models (2025–2026)</li>
+      <li>Probability and Statistics (2024–2025)</li>
+      <li>Neural Network and Deep Learning (2022–2023)</li>
+    </ul>
+  </section>
+
+  <footer><a href="#top">Back to top</a>
+  </footer>
+</main>
+<dialog aria-label="Image viewer">
+  <form method="dialog"><button autofocus aria-label="Close">×</button></form>
+  <img alt="">
+</dialog>
+</body>
+</html>

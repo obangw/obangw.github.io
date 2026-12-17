@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="王博，复旦大学博士生，目前在 Nex-AGI，研究智能体、持续学习与记忆。">
+  <title>王博 | Bo Wang</title>
+  <link rel="icon" href="monogram.svg" type="image/svg+xml">
+  <link rel="alternate" hreflang="en" href="index.html">
+  <link rel="preload" as="font" href="lato-regular.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+<main id="top">
+  <header>
+    <h1>Bo Wang <span lang="zh-CN">（王博）</span></h1>
+    <a class="portrait preview" href="bo-wang.jpg" aria-label="查看个人照片">
+      <img src="bo-wang.jpg" width="1280" height="1920" alt="湖边的王博" fetchpriority="high">
+    </a>
+    <div class="intro">
+        <p>我在<a href="https://www.fudan.edu.cn/">复旦大学</a>读计算机科学博士，师从<a href="https://xpqiu.github.io/">邱锡鹏教授</a>，目前在 <a href="https://nex-agi.com/n1/en/">Nex-AGI</a>。</p>
+        <p>比起典型的研究者，我觉得自己更像个 <em>dreamer</em>。我常常先有一个愿望。比如，要是 AI 能记住昨天犯过的错，今天就少走点弯路，该多好。接着，我会带着这个问题去学一个新领域，找一件自己能做的事。过去几年的研究都是这样开始的。我希望这些小小的贡献，最终能拼出我想象中的 AI。比起发了多少篇论文，我更在意自己想明白了什么。</p>
+        <p>我一直对<strong>智能体、持续学习和记忆</strong>感兴趣，想做些有趣又有用的东西。最近我在研究怎样为组织建立共同记忆，以及怎样让人和 AI 协作得更高效。</p>
+        <p>很庆幸一路上有这么多同行的朋友。也很想认识同样喜欢琢磨这些问题的你，欢迎写信给我。<br><a href="mailto:oliver.b.wang2001@gmail.com">oliver.b.wang2001@gmail.com</a></p>
+        <nav aria-label="个人链接"><span><a href="https://scholar.google.com/citations?user=Q8xj86EAAAAJ&amp;hl=en">Google Scholar</a> <span class="div" aria-hidden="true">/</span> <a href="Bo-Wang-CV.pdf">英文简历</a></span> <span class="div" aria-hidden="true">/</span> <span><a href="https://x.com/bo_wang39720">Twitter (X)</a> <span class="div" aria-hidden="true">/</span> <a href="https://www.xiaohongshu.com/user/profile/638aa6ec000000001f017610">小红书</a> <span class="div" aria-hidden="true">/</span> <a href="index.html" hreflang="en" lang="en">English</a></span></nav>
+    </div>
+  </header>
+
+  <section id="news">
+    <h2>动态</h2>
+    <ul class="history">
+      <li><strong>[2026 年 12 月]</strong> 我们发布了新论文《<a href="https://huggingface.co/papers/2612.11568">What Matters Right Now?</a>》。在多轮对话中，AI 能预测用户接下来最关心回复里的哪一部分吗？</li>
+      <li><strong>[2026 年]</strong> 我在字节跳动飞书实习期间主导了 <a href="#context">ContextWeave</a> 的开发，用跨越数月的真实工作记录评测智能体的记忆。这也是我们 infiniteRL 小组的工作。论文在 ICLR 评审中获得了高分。</li>
+      <li><strong>[2025 年]</strong> 我和一群特别棒的学弟学妹一起研究强化学习（RL）。我们给小组起了个名字叫 <strong>infiniteRL</strong>，现在想想还是觉得太酷了！一年里，大家一起发表了两篇 CCF A 类论文和一篇 CCF B 类论文。</li>
+      <li><strong>[2025 年]</strong> 我们的 <a href="#implicit">Implicit Reward as the Bridge</a> 中了 NeurIPS，<a href="#rearank">REARANK</a> 中了 EMNLP。Implicit Reward 是我特别喜欢的一篇工作，理论和实验结合得很漂亮。我对后训练的很多理解，都是在做这篇工作时形成的。就是没拿奖有点可惜，hhh。</li>
+      <li><strong>[2024 年]</strong> 我对智能体和记忆的兴趣始于 <a href="#memory">In-Memory Learning</a>。我们让智能体把经验写成笔记，边尝试边修改，看看它能不能就这样学会解决新问题。</li>
+      <li><strong>[2023–2024 年]</strong> 我的研究从上海人工智能实验室的 <a href="https://github.com/InternLM/InternLM">InternLM</a> 团队起步。我们是国内最早训练大语言模型的团队之一。我参与了两代模型的训练，InternLM 和 InternLM2 的分词器都是我构建的。关于分词器，我还有好多想法想试试，不过看起来时机还没到。</li>
+    </ul>
+  </section>
+
+  <section id="papers">
+    <h2>代表论文</h2>
+    <p class="note">完整列表见 <a href="https://scholar.google.com/citations?user=Q8xj86EAAAAJ&amp;hl=en">Google Scholar</a>。星号（*）表示同等贡献。</p>
+    <article class="paper" id="attention">
+      <a href="attention.png" class="preview" aria-label="放大图片 · 从下一轮对话判断用户关注的内容">
+        <img loading="lazy" src="attention.png" alt="从下一轮对话判断用户关注的内容" width="1254" height="1100">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2612.11568">What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction</a></h3>
+        <div class="byline" lang="en">Yang Liu*, <strong>Bo Wang</strong>*, Enxi Wang, Luozhijie Jin, Yuqian Yao<span id="rest-attention">, Yikai Zhang, Xiaojie Li, Jianhan Liao, Yuchen Ni, Fengye Yuan, Xinchi Chen, Yining Zheng, Xipeng Qiu</span><span hidden class="etc">, et al.</span> <button hidden type="button" class="reveal" aria-controls="rest-attention" data-more="其余作者" data-less="收起">其余作者</button></div>
+        <div class="resources"><em>arXiv</em>, 2026 &nbsp; <a href="https://arxiv.org/pdf/2612.11568">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://huggingface.co/papers/2612.11568">Hugging Face</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/Linxi000/attention-misalignment">代码</a></div>
+        <p>读完 AI 的回复，人会接着问哪一部分？我们分析了 40,375 轮真实对话。在对照实验中，只调整回复顺序，把用户关心的内容放在前面，就能减少完成任务所需的对话轮数。</p>
+      </div>
+    </article>
+    <article class="paper" id="context">
+      <a href="context.png" class="preview" aria-label="放大图片 · ContextWeave 如何评测智能体的跨任务记忆">
+        <img loading="lazy" src="context.png" alt="ContextWeave 如何评测智能体的跨任务记忆" width="1395" height="530">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2608.04830">ContextWeave: A Real-World Workflow Benchmark</a></h3>
+        <div class="byline" lang="en"><strong>Bo Wang</strong>*, Yuqian Yao*, Enxi Wang*, Luozhijie Jin*, Yang Liu*<span id="rest-context">, Yiran Suo, Yuxuan Cai, Enyu Zhou, Yufei Gao, Honglin Guo, Tianyu Huai, Li Ji, Zhikai Lei, Bufan Li, Lizhi Lin, Jinxiu Liu, Jie Yang, Jiazheng Zhou, Maosen Zhou, Pengfang Qian, Shichun Liu, Guanshan Liu, Hao Zheng, Yunhao Yu, Hang Yan, Jihua Kang, Xinchi Chen, Xipeng Qiu</span><span hidden class="etc">, et al.</span> <button hidden type="button" class="reveal" aria-controls="rest-context" data-more="其余作者" data-less="收起">其余作者</button></div>
+        <div class="resources"><em>arXiv</em>, 2026 &nbsp; <a href="https://arxiv.org/pdf/2608.04830">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/OpenMOSS/ContextWeave">代码</a></div>
+        <p>记住过去的工作，能让智能体更好地完成下一个任务吗？我们用跨越数月的工作记录重建了 1,005 个可执行任务，考察记忆如何影响任务质量，以及智能体遵循个人偏好的能力。</p>
+      </div>
+    </article>
+    <article class="paper" id="implicit">
+      <a href="implicit.png" class="preview" aria-label="放大图片 · 监督微调与偏好优化之间的关系">
+        <img loading="lazy" src="implicit.png" alt="监督微调与偏好优化之间的关系" width="1368" height="828">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2507.00018">Implicit Reward as the Bridge: A Unified View of SFT and DPO Connections</a></h3>
+        <div class="byline" lang="en"><strong>Bo Wang</strong>*, Qinyuan Cheng*, Runyu Peng*, Rong Bao, Peiji Li, Qipeng Guo, Linyang Li, Zhiyuan Zeng, Yunhua Zhou, Xipeng Qiu</div>
+        <div class="resources"><em>NeurIPS</em>, 2025 &nbsp; <a href="https://arxiv.org/pdf/2507.00018">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://papers.neurips.cc/paper_files/paper/2025/hash/6599417a0b34d6ab7836cf86f8dd138c-Abstract-Conference.html">会议论文集</a></div>
+        <p>我们从隐式奖励的角度解释监督微调（SFT）和直接偏好优化（DPO）之间的联系，发现常用的监督微调目标省略了一项 KL 散度，并据此改进了训练方法。</p>
+      </div>
+    </article>
+    <article class="paper" id="rearank">
+      <a href="rearank.png" class="preview" aria-label="放大图片 · 先推理再排序的文档重排方法">
+        <img loading="lazy" src="rearank.png" alt="先推理再排序的文档重排方法" width="1350" height="630">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2505.20046">REARANK: Reasoning Re-ranking Agent via Reinforcement Learning</a></h3>
+        <div class="byline" lang="en">Le Zhang*, <strong>Bo Wang</strong>*, Xipeng Qiu, Siva Reddy, Aishwarya Agrawal</div>
+        <div class="resources"><em>EMNLP</em>, 2025 &nbsp; <a href="https://arxiv.org/pdf/2505.20046">PDF</a> <span class="div" aria-hidden="true">/</span> <a href="https://github.com/lezhang7/Rearank">代码</a></div>
+        <p>我们用强化学习训练语言模型，让它先分析多篇文档和问题的相关性，再给出排序。仅用 179 条标注样本，REARANK-7B 在需要推理的 BRIGHT 基准上就超过了 GPT-4。</p>
+      </div>
+    </article>
+    <article class="paper" id="memory">
+      <a href="memory.png" class="preview" aria-label="放大图片 · 智能体如何将过去的经验整理成可复用的笔记">
+        <img loading="lazy" src="memory.png" alt="智能体如何将过去的经验整理成可复用的笔记" width="1266" height="672">
+      </a>
+      <div>
+        <h3 lang="en"><a href="https://arxiv.org/abs/2403.02757">In-Memory Learning: A Declarative Learning Framework for Large Language Models</a></h3>
+        <div class="byline" lang="en"><strong>Bo Wang</strong>, Tianxiang Sun, Hang Yan, Siyin Wang, Qingyuan Cheng, Xipeng Qiu</div>
+        <div class="resources"><em>arXiv</em>, 2024 &nbsp; <a href="https://arxiv.org/pdf/2403.02757">PDF</a></div>
+        <p>不更新模型参数，智能体能从经验中学习吗？我们让智能体把一次次尝试中的经验写成笔记，随时修订，遇到类似问题时再查阅。</p>
+      </div>
+    </article>
+  </section>
+
+  <section id="more">
+    <h2>其他论文</h2>
+    <ul lang="en" class="other">
+      <li><a href="https://arxiv.org/abs/2604.11297">The Past Is Not Past: Memory-Enhanced Dynamic Reward Shaping</a>. <em>EMNLP 2026</em>.</li>
+      <li><a href="https://arxiv.org/abs/2603.04918">BandPO: Bridging Trust Regions and Ratio Clipping via Probability-Aware Bounds for LLM Reinforcement Learning</a>. <em>ICML 2026</em>.</li>
+      <li><a href="https://aclanthology.org/2026.acl-long.405/">Efficient KL Divergence Estimation via Truncated Top-K Integration for Large Language Models</a>. <em>ACL 2026</em>.</li>
+      <li><a href="https://arxiv.org/abs/2410.23918">BitStack: Any-Size Compression of Large Language Models in Variable Memory Environments</a>. <em>ICLR 2025</em>.</li>
+      <li><a href="https://arxiv.org/abs/2412.14135">Scaling of Search and Learning: A Roadmap to Reproduce o1 from Reinforcement Learning Perspective</a>. <em>arXiv 2024</em>.</li>
+    </ul>
+  </section>
+
+  <section id="teaching">
+    <h2>助教经历</h2>
+    <p>我曾在复旦大学担任以下课程的助教。</p>
+    <ul>
+      <li>大语言模型理论与方法 (2025–2026)</li>
+      <li>概率论与数理统计 (2024–2025)</li>
+      <li>神经网络与深度学习 (2022–2023)</li>
+    </ul>
+  </section>
+
+  <footer><a href="#top">返回顶部</a>
+  </footer>
+</main>
+<dialog aria-label="查看原图">
+  <form method="dialog"><button autofocus aria-label="关闭">×</button></form>
+  <img alt="">
+</dialog>
+</body>
+</html>
